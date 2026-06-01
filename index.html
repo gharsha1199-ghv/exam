@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realistic Shooting Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div class="hud-left">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="ammo">Ammo: <span id="ammo">30</span>/30</div>
+            </div>
+            <div class="hud-center">
+                <div class="timer">Time: <span id="timer">60</span>s</div>
+            </div>
+            <div class="hud-right">
+                <div class="accuracy">Accuracy: <span id="accuracy">100</span>%</div>
+                <div class="kills">Kills: <span id="kills">0</span></div>
+            </div>
+        </div>
+        
+        <div class="game-area" id="gameArea">
+            <div class="crosshair" id="crosshair"></div>
+            <div class="muzzle-flash" id="muzzleFlash"></div>
+        </div>
+        
+        <div class="controls-panel">
+            <button id="startBtn" class="btn">Start Game</button>
+            <button id="reloadBtn" class="btn" disabled>Reload (R)</button>
+            <button id="pauseBtn" class="btn" disabled>Pause (P)</button>
+        </div>
+        
+        <div class="instructions">
+            <h3>Controls:</h3>
+            <p>🖱️ Mouse Click - Fire</p>
+            <p>⌨️ R - Reload</p>
+            <p>⌨️ P - Pause</p>
+            <p>🎯 Aim at targets and shoot!</p>
+        </div>
+        
+        <div class="game-over" id="gameOver" style="display: none;">
+            <h2>Game Over!</h2>
+            <div class="final-stats">
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <p>Targets Hit: <span id="finalKills">0</span></p>
+                <p>Accuracy: <span id="finalAccuracy">0</span>%</p>
+            </div>
+            <button id="restartBtn" class="btn">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
